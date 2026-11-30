@@ -113,40 +113,40 @@
       "adapter": "github-release",
       "selection": "latest-stable",
       "repository": "yt-dlp/yt-dlp",
-      "version": "2026.10.26",
+      "version": "2026.11.23",
       "assets": [
         {
           "target": "win-x64",
-          "releaseId": 424834875,
-          "releaseTag": "2026.10.26",
-          "releasePublishedAtUtc": "2026-10-26T22:25:26Z",
-          "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26",
-          "assetId": 679669633,
+          "releaseId": 456135755,
+          "releaseTag": "2026.11.23",
+          "releasePublishedAtUtc": "2026-11-23T23:49:56Z",
+          "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23",
+          "assetId": 784995078,
           "assetName": "yt-dlp.exe",
-          "sourceUrl": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.exe",
+          "sourceUrl": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
           "kind": "file",
-          "size": 23575744,
-          "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+          "size": 23627865,
+          "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c",
           "members": [
             {
               "tool": "yt-dlp",
               "path": "Tools/win-x64/yt-dlp/yt-dlp.exe",
-              "size": 23575744,
-              "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+              "size": 23627865,
+              "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c",
               "licenseNotes": "Official Windows standalone executable; the combined PyInstaller work is GPLv3+."
             }
           ],
           "archive": {
             "repository": "Chlience/yt-dlp-tauri-toolchain",
-            "releaseTag": "toolchain-20261116.1",
-            "assetName": "yt-dlp-2026.10.26-yt-dlp-f5389d3698ecde4e.exe",
-            "size": 23575744,
-            "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d"
+            "releaseTag": "toolchain-20261130.1",
+            "assetName": "yt-dlp-2026.11.23-yt-dlp-622ed48023cac1da.exe",
+            "size": 23627865,
+            "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c"
           }
         }
       ]
     }
   ],
-  "revision": "20261116.1",
-  "generatedAtUtc": "2026-11-16T11:32:29.131Z"
+  "revision": "20261130.1",
+  "generatedAtUtc": "2026-11-30T13:51:05.568Z"
 }

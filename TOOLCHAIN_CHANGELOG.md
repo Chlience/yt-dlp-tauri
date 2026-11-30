@@ -2,6 +2,10 @@
 
 Tool updates are published independently from application releases
 
+## 20261130.1 - 2026-11-30
+
+- `yt-dlp`: `2026.10.26` -> `2026.11.23`
+
 ## 20261116.1 - 2026-11-16
 
 - `deno`: `v2.9.7` -> `v2.9.8`
