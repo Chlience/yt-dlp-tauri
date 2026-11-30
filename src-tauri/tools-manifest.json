@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "revision": "20261116.1",
-  "retrievedAtUtc": "2026-11-16T11:32:29.131Z",
+  "revision": "20261130.1",
+  "retrievedAtUtc": "2026-11-30T13:51:05.568Z",
   "targets": [
     {
       "target": "win-x64",
@@ -9,11 +9,11 @@
         {
           "name": "yt-dlp",
           "path": "Tools/win-x64/yt-dlp/yt-dlp.exe",
-          "sourceUrl": "https://github.com/Chlience/yt-dlp-tauri-toolchain/releases/download/toolchain-20261116.1/yt-dlp-2026.10.26-yt-dlp-f5389d3698ecde4e.exe",
-          "sourceSize": 23575744,
-          "sourceSha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
-          "version": "2026.10.26",
-          "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+          "sourceUrl": "https://github.com/Chlience/yt-dlp-tauri-toolchain/releases/download/toolchain-20261130.1/yt-dlp-2026.11.23-yt-dlp-622ed48023cac1da.exe",
+          "sourceSize": 23627865,
+          "sourceSha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c",
+          "version": "2026.11.23",
+          "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c",
           "kind": "file",
           "licenseNotes": "Official Windows standalone executable; the combined PyInstaller work is GPLv3+."
         },
