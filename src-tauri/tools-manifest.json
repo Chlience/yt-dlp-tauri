@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "revision": "20261116.1",
-  "retrievedAtUtc": "2026-11-16T11:32:29.131Z",
+  "revision": "20261207.1",
+  "retrievedAtUtc": "2026-12-07T13:39:06.098Z",
   "targets": [
     {
       "target": "win-x64",
@@ -9,22 +9,22 @@
         {
           "name": "yt-dlp",
           "path": "Tools/win-x64/yt-dlp/yt-dlp.exe",
-          "sourceUrl": "https://github.com/Chlience/yt-dlp-tauri-toolchain/releases/download/toolchain-20261116.1/yt-dlp-2026.10.26-yt-dlp-f5389d3698ecde4e.exe",
-          "sourceSize": 23575744,
-          "sourceSha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
-          "version": "2026.10.26",
-          "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+          "sourceUrl": "https://github.com/Chlience/yt-dlp-tauri-toolchain/releases/download/toolchain-20261207.1/yt-dlp-2026.12.06-yt-dlp-ac8abef21e2c2a6a.exe",
+          "sourceSize": 23634477,
+          "sourceSha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
+          "version": "2026.12.06",
+          "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
           "kind": "file",
           "licenseNotes": "Official Windows standalone executable; the combined PyInstaller work is GPLv3+."
         },
         {
           "name": "ffmpeg",
           "path": "Tools/win-x64/ffmpeg/bin/ffmpeg.exe",
-          "sourceUrl": "https://github.com/Chlience/yt-dlp-tauri-toolchain/releases/download/toolchain-20261116.1/ffmpeg-windows-autobuild-2026-10-31-18-18-ffmpeg-N-128251-g6d1bfd7609-win64-gpl-7c3535fd0e0960bb.zip",
-          "sourceSize": 201746086,
-          "sourceSha256": "7c3535fd0e0960bbebb8bf8acc71292e855c97f58a628fd4f43aacc2adc16c87",
-          "version": "autobuild-2026-10-31-18-18",
-          "sha256": "ded4a312a89a18e5b8808e53e20e46588e305365d748f1e4c709ee037bb2e12f",
+          "sourceUrl": "https://github.com/Chlience/yt-dlp-tauri-toolchain/releases/download/toolchain-20261207.1/ffmpeg-windows-autobuild-2026-11-29-21-54-ffmpeg-N-129398-gbfce5ca571-win64-gpl-ce4085b082cc458f.zip",
+          "sourceSize": 206013342,
+          "sourceSha256": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d",
+          "version": "autobuild-2026-11-29-21-54",
+          "sha256": "55277e216975a31c094a5c6359ff4908cb065f8f799ae67e4caadca2b45e29f5",
           "kind": "zip",
           "licenseNotes": "GPL build recommended by yt-dlp; redistribution requires the applicable GPL notices and corresponding-source availability.",
           "archivePathSuffix": "bin/ffmpeg.exe"
@@ -32,11 +32,11 @@
         {
           "name": "ffprobe",
           "path": "Tools/win-x64/ffmpeg/bin/ffprobe.exe",
-          "sourceUrl": "https://github.com/Chlience/yt-dlp-tauri-toolchain/releases/download/toolchain-20261116.1/ffmpeg-windows-autobuild-2026-10-31-18-18-ffmpeg-N-128251-g6d1bfd7609-win64-gpl-7c3535fd0e0960bb.zip",
-          "sourceSize": 201746086,
-          "sourceSha256": "7c3535fd0e0960bbebb8bf8acc71292e855c97f58a628fd4f43aacc2adc16c87",
-          "version": "autobuild-2026-10-31-18-18",
-          "sha256": "993141792a1d6f94bc91bd805eb1979b1702bfb4ea3ed4957788da8b737bd6cb",
+          "sourceUrl": "https://github.com/Chlience/yt-dlp-tauri-toolchain/releases/download/toolchain-20261207.1/ffmpeg-windows-autobuild-2026-11-29-21-54-ffmpeg-N-129398-gbfce5ca571-win64-gpl-ce4085b082cc458f.zip",
+          "sourceSize": 206013342,
+          "sourceSha256": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d",
+          "version": "autobuild-2026-11-29-21-54",
+          "sha256": "f646e957338a8e6c32199160ed7f478a747b72d6269f974c11cbadfb93ee8cf8",
           "kind": "zip",
           "licenseNotes": "Distributed from the same GPL FFmpeg build as ffmpeg.exe.",
           "archivePathSuffix": "bin/ffprobe.exe"
