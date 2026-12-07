@@ -49,58 +49,58 @@
       "adapter": "github-release",
       "selection": "previous-complete-month",
       "repository": "yt-dlp/FFmpeg-Builds",
-      "version": "autobuild-2026-10-31-18-18",
+      "version": "autobuild-2026-11-29-21-54",
       "assets": [
         {
           "target": "win-x64",
-          "releaseId": 430105778,
-          "releaseTag": "autobuild-2026-10-31-18-18",
-          "releasePublishedAtUtc": "2026-10-31T18:18:41Z",
-          "releaseUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/tag/autobuild-2026-10-31-18-18",
-          "assetId": 696123941,
-          "assetName": "ffmpeg-N-128251-g6d1bfd7609-win64-gpl.zip",
-          "sourceUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-10-31-18-18/ffmpeg-N-128251-g6d1bfd7609-win64-gpl.zip",
+          "releaseId": 462695814,
+          "releaseTag": "autobuild-2026-11-29-21-54",
+          "releasePublishedAtUtc": "2026-11-29T21:54:44Z",
+          "releaseUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/tag/autobuild-2026-11-29-21-54",
+          "assetId": 810026983,
+          "assetName": "ffmpeg-N-129398-gbfce5ca571-win64-gpl.zip",
+          "sourceUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-29-21-54/ffmpeg-N-129398-gbfce5ca571-win64-gpl.zip",
           "kind": "zip",
-          "size": 201746086,
-          "sha256": "7c3535fd0e0960bbebb8bf8acc71292e855c97f58a628fd4f43aacc2adc16c87",
+          "size": 206013342,
+          "sha256": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d",
           "members": [
             {
               "tool": "ffmpeg",
               "path": "Tools/win-x64/ffmpeg/bin/ffmpeg.exe",
-              "size": 169975296,
-              "sha256": "ded4a312a89a18e5b8808e53e20e46588e305365d748f1e4c709ee037bb2e12f",
+              "size": 173059584,
+              "sha256": "55277e216975a31c094a5c6359ff4908cb065f8f799ae67e4caadca2b45e29f5",
               "licenseNotes": "GPL build recommended by yt-dlp; redistribution requires the applicable GPL notices and corresponding-source availability.",
               "archivePathSuffix": "bin/ffmpeg.exe",
-              "archivePath": "ffmpeg-N-128251-g6d1bfd7609-win64-gpl/bin/ffmpeg.exe"
+              "archivePath": "ffmpeg-N-129398-gbfce5ca571-win64-gpl/bin/ffmpeg.exe"
             },
             {
               "tool": "ffprobe",
               "path": "Tools/win-x64/ffmpeg/bin/ffprobe.exe",
-              "size": 169760768,
-              "sha256": "993141792a1d6f94bc91bd805eb1979b1702bfb4ea3ed4957788da8b737bd6cb",
+              "size": 172843008,
+              "sha256": "f646e957338a8e6c32199160ed7f478a747b72d6269f974c11cbadfb93ee8cf8",
               "licenseNotes": "Distributed from the same GPL FFmpeg build as ffmpeg.exe.",
               "archivePathSuffix": "bin/ffprobe.exe",
-              "archivePath": "ffmpeg-N-128251-g6d1bfd7609-win64-gpl/bin/ffprobe.exe"
+              "archivePath": "ffmpeg-N-129398-gbfce5ca571-win64-gpl/bin/ffprobe.exe"
             }
           ],
           "archive": {
             "repository": "Chlience/yt-dlp-tauri-toolchain",
-            "releaseTag": "toolchain-20261116.1",
-            "assetName": "ffmpeg-windows-autobuild-2026-10-31-18-18-ffmpeg-N-128251-g6d1bfd7609-win64-gpl-7c3535fd0e0960bb.zip",
-            "size": 201746086,
-            "sha256": "7c3535fd0e0960bbebb8bf8acc71292e855c97f58a628fd4f43aacc2adc16c87"
+            "releaseTag": "toolchain-20261207.1",
+            "assetName": "ffmpeg-windows-autobuild-2026-11-29-21-54-ffmpeg-N-129398-gbfce5ca571-win64-gpl-ce4085b082cc458f.zip",
+            "size": 206013342,
+            "sha256": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d"
           }
         }
       ],
       "redistribution": {
         "archiveEligible": true,
         "provenance": {
-          "binaryReleaseUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/tag/autobuild-2026-10-31-18-18",
-          "binarySha256": "7c3535fd0e0960bbebb8bf8acc71292e855c97f58a628fd4f43aacc2adc16c87",
-          "ffmpegSourceRevision": "6d1bfd760916ab52814b950692d1c1635d29f3c7",
-          "buildRepositoryRevision": "58084b7cf4984303a34b610ba3ad8f04059d5d89",
-          "checksumUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-10-31-18-18/checksums.sha256",
-          "checksumSha256": "b0861bfd4092ff38f4fc12dfb55ee3fef557f00809d342a0ed328db0f351ccf7",
+          "binaryReleaseUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/tag/autobuild-2026-11-29-21-54",
+          "binarySha256": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d",
+          "ffmpegSourceRevision": "bfce5ca571a79b413a9e10f901f0ba23f342c6c9",
+          "buildRepositoryRevision": "2b1ff36a6947f76cfbd987bc2b4da4fd9c18e96a",
+          "checksumUrl": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-29-21-54/checksums.sha256",
+          "checksumSha256": "f80640cda1cc672de4e9a75cdfe0d344688567a914e3a75f33cc3701111b95ba",
           "licenseFiles": [
             "LICENSE",
             "THIRD-PARTY-NOTICES.md"
@@ -113,40 +113,40 @@
       "adapter": "github-release",
       "selection": "latest-stable",
       "repository": "yt-dlp/yt-dlp",
-      "version": "2026.10.26",
+      "version": "2026.12.06",
       "assets": [
         {
           "target": "win-x64",
-          "releaseId": 424834875,
-          "releaseTag": "2026.10.26",
-          "releasePublishedAtUtc": "2026-10-26T22:25:26Z",
-          "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26",
-          "assetId": 679669633,
+          "releaseId": 470792064,
+          "releaseTag": "2026.12.06",
+          "releasePublishedAtUtc": "2026-12-06T01:09:05Z",
+          "releaseUrl": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06",
+          "assetId": 838934436,
           "assetName": "yt-dlp.exe",
-          "sourceUrl": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.exe",
+          "sourceUrl": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
           "kind": "file",
-          "size": 23575744,
-          "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+          "size": 23634477,
+          "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
           "members": [
             {
               "tool": "yt-dlp",
               "path": "Tools/win-x64/yt-dlp/yt-dlp.exe",
-              "size": 23575744,
-              "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d",
+              "size": 23634477,
+              "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
               "licenseNotes": "Official Windows standalone executable; the combined PyInstaller work is GPLv3+."
             }
           ],
           "archive": {
             "repository": "Chlience/yt-dlp-tauri-toolchain",
-            "releaseTag": "toolchain-20261116.1",
-            "assetName": "yt-dlp-2026.10.26-yt-dlp-f5389d3698ecde4e.exe",
-            "size": 23575744,
-            "sha256": "f5389d3698ecde4ef06f4e6b1ce0294fe9ac1396228c8990b8d3416d6d177a7d"
+            "releaseTag": "toolchain-20261207.1",
+            "assetName": "yt-dlp-2026.12.06-yt-dlp-ac8abef21e2c2a6a.exe",
+            "size": 23634477,
+            "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5"
           }
         }
       ]
     }
   ],
-  "revision": "20261116.1",
-  "generatedAtUtc": "2026-11-16T11:32:29.131Z"
+  "revision": "20261207.1",
+  "generatedAtUtc": "2026-12-07T13:39:06.098Z"
 }
