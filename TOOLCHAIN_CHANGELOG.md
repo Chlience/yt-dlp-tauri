@@ -2,6 +2,12 @@
 
 Tool updates are published independently from application releases
 
+## 20261228.1 - 2026-12-28
+
+- `deno`: `v2.9.8` -> `v2.9.10`
+- `ffmpeg-windows`: `autobuild-2026-10-31-18-18` -> `autobuild-2026-11-29-21-54`
+- `yt-dlp`: `2026.10.26` -> `2026.12.12`
+
 ## 20261116.1 - 2026-11-16
 
 - `deno`: `v2.9.7` -> `v2.9.8`
